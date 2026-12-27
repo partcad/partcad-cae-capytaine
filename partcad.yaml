@@ -12,8 +12,7 @@ desc: |
   what periods it does so by itself. Small waves, and water with no viscosity.
 
 # It needs the first PartCAD release that hands an implementation what the object
-# weighs (`reads: [mass]`), and names it in a `partcad:` once it has a repository of
-# its own.
+# weighs (`reads: [mass]`), and names it in a `partcad:` as soon as there is one.
 
 pythonRequirements:
   - capytaine==3.1.0
